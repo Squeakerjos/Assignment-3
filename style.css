@@ -1,0 +1,58 @@
+body {
+    background-color: #091b38;
+    color: #fff5dc;
+    font-family: Georgia, serif;
+}
+
+.theme-panel, .theme-card {
+    background-color: #102c52;
+    border: 1px solid #d8a64e;
+    color: #fff5dc;
+}
+
+h1, h2, h3, a, .navbar .nav-link {
+    color: #f3c56d;
+}
+
+a:hover, .navbar .nav-link:hover {
+    color: #fff5dc;
+}
+
+.hero {
+    background: #102c52 url("Images/castle.jpg") center / cover;
+    border: 1px solid #d8a64e;
+    text-shadow: 2px 2px 3px black;
+}
+
+.theme-button {
+    background-color: #102c52;
+    color: #f3c56d;
+    border-color: #f3c56d;
+}
+
+.owl-image {
+    height: 105px;
+    object-fit: contain;
+}
+
+.about-image {
+    max-height: 150px;
+    object-fit: contain;
+}
+
+.project-image {
+    height: 140px;
+    object-fit: contain;
+    background-color: #091b38;
+}
+
+.blog-image {
+    height: 170px;
+    object-fit: contain;
+    background-color: #091b38;
+}
+
+
+.navbar.theme-panel {
+    --bs-dark-rgb: 16, 44, 82;
+}
